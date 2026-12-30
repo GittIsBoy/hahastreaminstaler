@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HAHASTREAM — Overlay rank Mobile Legends & Valorant</title>
+  <meta name="description" content="Aplikasi desktop Windows untuk menampilkan kartu rank Mobile Legends dan Valorant secara live di layar stream kamu." />
+  <link rel="icon" type="image/svg+xml" href="./assets/hahastream-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="page-shell">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="HAHASTREAM beranda">
+        <img src="./assets/hahastream-logo.svg" alt="" width="28" height="28" class="brand-mark" />
+        <span class="brand-name">HAHASTREAM</span>
+      </a>
+
+      <a href="./HAHASTREAM_0.1.4_x64-setup.exe" download class="nav-cta">
+        Unduh
+      </a>
+    </div>
+  </header>
+
+  <main id="top" class="page-main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-meta">
+          </div>
+
+          <h1>Overlay rank live untuk stream MLBB dan Valorant</h1>
+
+          <p class="hero-lead">
+            Aplikasi ringan di Windows untuk menampilkan kartu rank langsung di layar live kamu. Bisa dipakai di semua aplikasi streaming, gratis untuk mode manual.
+          </p>
+
+          <div class="hero-actions">
+            <a href="./HAHASTREAM_0.1.4_x64-setup.exe" download class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12" />
+                <path d="m7 10 5 5 5-5" />
+                <path d="M5 21h14" />
+              </svg>
+              <span>Unduh installer Windows</span>
+            </a>
+            <a
+              href="https://wa.me/6282258523573?text=Halo%20admin%20HAHASTREAM%2C%20saya%20mau%20aktivasi%20license%20key%20fitur%20Akun%20%26%20Sync."
+              target="_blank"
+              rel="noreferrer"
+              class="btn btn-secondary"
+            >
+              Aktivasi sync
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Simulasi kartu overlay HAHASTREAM">
+          <div class="deck-window">
+            <div class="deck-topbar">
+              <div class="deck-tabs" role="tablist" aria-label="Pilih game preview">
+                <button type="button" role="tab" class="deck-tab is-active" data-game="mlbb" aria-selected="true">
+                  Mobile Legends
+                </button>
+                <button type="button" role="tab" class="deck-tab" data-game="valorant" aria-selected="false">
+                  Valorant
+                </button>
+              </div>
+              <span class="deck-endpoint mono">
+                <span class="status-dot" aria-hidden="true"></span>
+                /overlay
+              </span>
+            </div>
+
+            <div class="deck-canvas">
+              <article class="overlay-card" id="overlay-card" data-game="mlbb">
+                <div class="overlay-card-head">
+                  <img id="preview-emblem" src="./assets/mythical-glory.webp" alt="Emblem rank" width="56" height="56" class="overlay-emblem" />
+                  <div class="overlay-identity">
+                    <div class="overlay-player-row">
+                      <span id="preview-player" class="overlay-player">Raka</span>
+                      <span id="preview-game-tag" class="overlay-game mono">MLBB</span>
+                    </div>
+                    <div id="preview-rank" class="overlay-rank">Mythical Glory</div>
+                    <div class="overlay-score-row">
+                      <span id="preview-value" class="overlay-value mono">62</span>
+                      <span id="preview-unit" class="overlay-unit mono">bintang</span>
+                      <span id="preview-delta" class="overlay-delta mono" aria-live="polite"></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="overlay-progress-wrap">
+                  <div class="overlay-progress-labels mono">
+                    <span id="preview-goal-left">Menuju Mythical Immortal</span>
+                    <span id="preview-goal-right">62 / 100</span>
+                  </div>
+                  <div class="overlay-progress-track">
+                    <div id="preview-progress-bar" class="overlay-progress-bar" style="transform: scaleX(0.62)"></div>
+                  </div>
+                </div>
+
+                <div class="overlay-stats mono">
+                  <div>
+                    <span class="stat-k">Rekor sesi</span>
+                    <span id="preview-record" class="stat-v">5W · 2L</span>
+                  </div>
+                  <div>
+                    <span class="stat-k">Winrate</span>
+                    <span id="preview-wr" class="stat-v">71%</span>
+                  </div>
+                  <div>
+                    <span class="stat-k">Streak</span>
+                    <span id="preview-streak" class="stat-v is-win">3W</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="deck-controls">
+              <div class="control-hint mono">
+                <span class="keycap">Preview</span>
+                <span>Simulasi update live</span>
+              </div>
+              <div class="control-buttons">
+                <button type="button" class="sim-btn sim-win" id="sim-win">+ Win</button>
+                <button type="button" class="sim-btn sim-loss" id="sim-loss">- Loss</button>
+                <button type="button" class="sim-btn sim-reset" id="sim-reset" aria-label="Reset simulasi">Reset</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="specs-strip" aria-label="Ringkasan rilis">
+      <div class="container specs-grid">
+        <div class="spec-item">
+          <div class="spec-label">Versi terbaru</div>
+          <div class="spec-value mono">0.1.4</div>
+          <div class="spec-note">Rilis desktop Windows x64</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Ukuran installer</div>
+          <div class="spec-value mono">4.55 MB</div>
+          <div class="spec-note">NSIS setup siap pasang</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Kompatibilitas</div>
+          <div class="spec-value mono">Browser link</div>
+          <div class="spec-note">Cocok untuk semua aplikasi live</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/hahastream-logo.svg" alt="" width="20" height="20" />
+        <span>HAHASTREAM</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://wa.me/6282258523573" target="_blank" rel="noreferrer">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

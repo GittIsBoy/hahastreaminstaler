@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#111318" stroke="rgba(255,255,255,0.12)" stroke-width="2" />
+  <!-- Electric teal broadcast accent bar -->
+  <rect x="28" y="30" width="7" height="68" rx="1.5" fill="#36b3a8" />
+  <!-- Left stem of H + arrow crossbar -->
+  <path d="M42 30H59V55H72V41L95 64L72 87V73H59V98H42V30Z" fill="#f4f5f7" />
+  <!-- Right upper & lower pillars of H cut cleanly around arrow -->
+  <path d="M77 30H94V53L77 36V30Z" fill="#f4f5f7" />
+  <path d="M77 92L94 75V98H77V92Z" fill="#f4f5f7" />
+</svg>
