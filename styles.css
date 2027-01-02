@@ -147,6 +147,70 @@ a:focus-visible {
   transform: scale(0.98);
 }
 
+.download-menu {
+  position: relative;
+}
+
+.download-menu > summary {
+  list-style: none;
+  cursor: pointer;
+  gap: 8px;
+}
+
+.download-menu > summary::-webkit-details-marker {
+  display: none;
+}
+
+.download-menu > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.download-menu > summary svg {
+  transition: transform 150ms var(--ease);
+}
+
+.download-menu[open] > summary svg {
+  transform: rotate(180deg);
+}
+
+.download-menu-list {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 50;
+  width: min(260px, calc(100vw - 32px));
+  padding: 6px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background-color: var(--card);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+}
+
+.download-menu-list a {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+.download-menu-list a:hover,
+.download-menu-list a:focus-visible {
+  background-color: var(--raised);
+}
+
+.download-menu-list span {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.download-menu-list small {
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
 .menu-toggle {
   display: none;
   width: 36px;

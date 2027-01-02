@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="QwuTsYC3DZGv6KaizSAA8LFBmlOGyMZ8AwuJiHwa_6o" />
   <title>HAHASTREAM - Overlay Rank MLBB &amp; Valorant untuk Stream</title>
-  <meta name="description" content="Download HAHASTREAM untuk menampilkan overlay rank Mobile Legends (MLBB) dan Valorant saat live streaming. Aplikasi Windows gratis untuk mode manual." />
+  <meta name="description" content="Download HAHASTREAM untuk Windows dan Android. Tampilkan overlay rank Mobile Legends (MLBB) dan Valorant saat live streaming." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://hahastream.vercel.app/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="id_ID" />
   <meta property="og:site_name" content="HAHASTREAM" />
   <meta property="og:title" content="HAHASTREAM - Overlay Rank MLBB &amp; Valorant untuk Stream" />
-  <meta property="og:description" content="Aplikasi Windows untuk menampilkan overlay rank Mobile Legends dan Valorant saat live streaming." />
+  <meta property="og:description" content="Aplikasi Windows dan Android untuk mengelola overlay rank Mobile Legends dan Valorant saat live streaming." />
   <meta property="og:url" content="https://hahastream.vercel.app/" />
   <meta property="og:image" content="https://hahastream.vercel.app/assets/hahastream-logo.jpg" />
   <meta property="og:image:alt" content="Logo HAHASTREAM" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="HAHASTREAM - Overlay Rank MLBB &amp; Valorant untuk Stream" />
-  <meta name="twitter:description" content="Aplikasi Windows untuk menampilkan overlay rank Mobile Legends dan Valorant saat live streaming." />
+  <meta name="twitter:description" content="Aplikasi Windows dan Android untuk mengelola overlay rank Mobile Legends dan Valorant saat live streaming." />
   <meta name="twitter:image" content="https://hahastream.vercel.app/assets/hahastream-logo.jpg" />
   <link rel="icon" type="image/svg+xml" href="./assets/hahastream-logo.svg" />
   <script type="application/ld+json">
@@ -27,9 +27,9 @@
       "@type": "SoftwareApplication",
       "name": "HAHASTREAM",
       "applicationCategory": "GameApplication",
-      "operatingSystem": "Windows 10, Windows 11",
-      "softwareVersion": "0.1.4",
-      "description": "Aplikasi Windows untuk menampilkan overlay rank Mobile Legends dan Valorant saat live streaming.",
+      "operatingSystem": ["Windows 10", "Windows 11", "Android"],
+      "softwareVersion": "0.1.4 (Windows), 0.1.7 (Android)",
+      "description": "Aplikasi Windows dan Android untuk mengelola overlay rank Mobile Legends dan Valorant saat live streaming.",
       "url": "https://hahastream.vercel.app/",
       "image": "https://hahastream.vercel.app/assets/hahastream-logo.jpg"
     }
@@ -67,9 +67,24 @@
         <span class="brand-name">HAHASTREAM</span>
       </a>
 
-      <a href="./HAHASTREAM_0.1.4_x64-setup.exe" download class="nav-cta">
-        Unduh
-      </a>
+      <details class="download-menu">
+        <summary class="nav-cta">
+          Unduh
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m7 10 5 5 5-5" />
+          </svg>
+        </summary>
+        <div class="download-menu-list">
+          <a href="./HAHASTREAM_0.1.4_x64-setup.exe" download>
+            <span>Windows</span>
+            <small>Installer desktop x64</small>
+          </a>
+          <a href="https://github.com/GittIsBoy/HAHASTREAM/releases/latest/download/HAHASTREAM-Android-arm64.apk">
+            <span>Android</span>
+            <small>APK ARM64 · instalasi manual</small>
+          </a>
+        </div>
+      </details>
     </div>
   </header>
 
@@ -83,10 +98,10 @@
           <h1>Overlay rank live untuk stream MLBB dan Valorant</h1>
 
           <p class="hero-lead">
-            Aplikasi ringan di Windows untuk menampilkan kartu rank langsung di layar live kamu. Bisa dipakai di semua aplikasi streaming, gratis untuk mode manual.
+            Aplikasi ringan untuk Windows dan Android agar kamu bisa mengelola kartu rank saat live. Bisa dipakai dengan semua aplikasi streaming.
           </p>
 
-          <div class="hero-actions">
+          <div class="hero-actions" id="download">
             <a href="./HAHASTREAM_0.1.4_x64-setup.exe" download class="btn btn-primary">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 3v12" />
@@ -94,6 +109,18 @@
                 <path d="M5 21h14" />
               </svg>
               <span>Unduh installer Windows</span>
+            </a>
+            <a
+              href="https://github.com/GittIsBoy/HAHASTREAM/releases/latest/download/HAHASTREAM-Android-arm64.apk"
+              class="btn btn-secondary"
+              aria-label="Unduh APK Android ARM64"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12" />
+                <path d="m7 10 5 5 5-5" />
+                <path d="M5 21h14" />
+              </svg>
+              <span>Unduh APK Android</span>
             </a>
             <a
               href="https://wa.me/6282258523573?text=Halo%20admin%20HAHASTREAM%2C%20saya%20mau%20aktivasi%20license%20key%20fitur%20Akun%20%26%20Sync."
@@ -104,6 +131,7 @@
               Aktivasi sync
             </a>
           </div>
+          <p class="hero-footnote">APK Android tersedia untuk ARM64. Instalasi dan pembaruan dikonfirmasi melalui Android.</p>
         </div>
 
         <div class="hero-visual" aria-label="Simulasi kartu overlay HAHASTREAM">
@@ -187,17 +215,17 @@
     <section class="specs-strip" aria-label="Ringkasan rilis">
       <div class="container specs-grid">
         <div class="spec-item">
-          <div class="spec-label">Versi terbaru</div>
+          <div class="spec-label">Versi Windows</div>
           <div class="spec-value mono">0.1.4</div>
-          <div class="spec-note">Rilis desktop Windows x64</div>
+          <div class="spec-note">Installer desktop x64</div>
         </div>
         <div class="spec-item">
-          <div class="spec-label">Ukuran installer</div>
-          <div class="spec-value mono">4.55 MB</div>
-          <div class="spec-note">NSIS setup siap pasang</div>
+          <div class="spec-label">Versi Android</div>
+          <div class="spec-value mono">0.1.7</div>
+          <div class="spec-note">APK ARM64 • instalasi manual</div>
         </div>
         <div class="spec-item">
-          <div class="spec-label">Kompatibilitas</div>
+          <div class="spec-label">Overlay</div>
           <div class="spec-value mono">Browser link</div>
           <div class="spec-note">Cocok untuk semua aplikasi live</div>
         </div>
